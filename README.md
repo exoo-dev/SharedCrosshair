@@ -2,6 +2,8 @@
 
 A lightweight, highly configurable crosshair system for competitive games, with optional player profiles saved to disk.
 
+**Version** 1.0.1 · **Unreal Engine** 5.8 
+
 ## Features
 
 - Lines (standard, T-shape, Y-shape), dot and circle, each with its own color, outline and blur.
