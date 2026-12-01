@@ -1,7 +1,5 @@
 # Changelog
 
-All notable changes to **Shared Crosshair** are listed here, newest first.
-
 ## [1.0.1]
 
 - **Added `CreateProfile(Name)`:** Creates and selects a copy of the active profile without overwriting existing ones.
