@@ -16,7 +16,6 @@ Version 1.0.1 — supports Unreal Engine 5.8.
 6. [Project Settings Reference](#project-settings-reference)
 7. [Profile Storage & File Format](#profile-storage--file-format)
 8. [Troubleshooting](#troubleshooting)
-9. [Version History](#version-history)
 
 ---
 
@@ -364,8 +363,3 @@ The widget sizes itself but does not position itself — its slot in your HUD la
 **A custom widget tree renders nothing.**
 Your subclassed widget tree is missing one of the required named widgets (`CrosshairSizeBox`, `CrosshairOverlay`, `LinesLayer`, `RingLayer`, `DotLayer`) — the log warns when this happens. See [Custom widget tree](#custom-widget-tree-advanced).
 
----
-
-## Version History
-
-Current version: **1.0.1**. See [CHANGELOG.md](../CHANGELOG.md) for the changes in each release, including how to upgrade from 1.0.
