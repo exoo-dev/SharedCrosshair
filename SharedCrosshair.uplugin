@@ -1,0 +1,27 @@
+﻿{
+	"FileVersion": 3,
+	"Version": 2,
+	"VersionName": "1.0.1",
+	"EngineVersion": "5.8.0",
+	"FriendlyName": "Shared Crosshair",
+	"Description": "Provide a crosshair widget for HUD or preview and a subsystem to save / load crosshair profiles using Json.",
+	"Category": "Shared Framework",
+	"CreatedBy": "Nicolas Pauchet",
+	"CreatedByURL": "",
+	"DocsURL": "https://docs.google.com/document/d/1a5AkRk8Mhz19VE5u7lbvB-zjyPvPxRNmJ16cqP-Wfcc",
+	"MarketplaceURL": "https://www.fab.com/portal/listings/e66d762e-95bd-423e-8cb3-8afeda8d7101/",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "SharedCrosshair",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"PlatformAllowList": [
+				"Win64"
+			]
+		}
+	]
+}
