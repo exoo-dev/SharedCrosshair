@@ -16,4 +16,3 @@ A lightweight, highly configurable crosshair system for competitive games, with 
 
 - [Documentation](Docs/DOCUMENTATION.md)
 - [Changelog](CHANGELOG.md)
-- [Fab listing](https://www.fab.com/portal/listings/e66d762e-95bd-423e-8cb3-8afeda8d7101/)
